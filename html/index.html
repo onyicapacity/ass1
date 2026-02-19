@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../html/index.css">
+</head>
+<body>
+
+    <h2>Grade Calculator</h2>
+
+    <label for="score">Enter Score (0-100):</label>
+    <input type="number" id="score" min="0" max="100" placeholder="e.g., 75">
+    <button onclick="displayGrade()">Calculate Grade</button>
+    
+    <p id="result">Enter a score and click "Calculate Grade" to see the result.</p>
+
+    
+      <h1>Array Operations Results</h1>
+    <p>Given array: **[12, 45, 3, 22, 89, 5, 30]**</p>
+    
+    <!-- Div elements to display results -->
+    <div id="allNumbers"></div>
+    <div id="evenNumbers"></div>
+    <div id="largestNumber"></div>
+    <div id="totalSum"></div>
+
+
+      <h1>Student Information</h1>
+    <button onclick="displayStudentInfo()">Run JavaScript Logic</button>
+    <div class="output-box" id="output">
+        <!-- Output will be displayed here -->
+    </div>
+
+<div class="container">
+        <h1>Even/Odd Checker</h1>
+        <label for="numberInput">Enter a number:</label>
+        <input type="number" id="numberInput" placeholder="Enter a number">
+        <button id="checkButton">Check</button>
+        <p id="result"></p>
+    </div>
+
+
+
+    <!-- <h1>Even/Odd Number Checker</h1> -->
+
+    <!-- <div>
+        <!-- <label for="number-input">Enter a number:</label> -->
+        <!-- Input field for the number -->
+        <!-- <input type="number" id="number-input"> -->
+        <!-- Button to trigger the check -->
+        <!-- <button id="check-button">Check Number</button> -->
+    </div> -->
+
+    <!-- Paragraph to display the result -->
+    <p id="result-paragraph"></p>
+
+
+
+    <div class="container">
+        <h2>Voting Eligibility Checker</h2>
+        <div class="form-group">
+            <label for="age">Enter your age:</label>
+            <input type="number" id="age" min="0" placeholder="e.g., 25">
+        </div>
+        <div class="form-group">
+            <input type="checkbox" id="citizen">
+            <label for="citizen" style="display: inline;">I am a citizen</label>
+        </div>
+        <button id="checkBtn">Check Eligibility</button>
+        <div id="result"></div>
+    </div>
+
+
+
+    <script src="../html/index.js"></script>
+</body>
+</html>
